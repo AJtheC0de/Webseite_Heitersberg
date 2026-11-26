@@ -1,0 +1,928 @@
+{
+  "seite": {
+    "name": "Spitex Heitersberg",
+    "claim": "Überall für alle",
+    "url": "https://www.spitex-heitersberg.ch",
+    "sprache": "de-CH",
+    "vorschau_noindex": true,
+    "dokumente_basis": "https://www.spitex-heitersberg.ch"
+  },
+
+  "marke": {
+    "logo": "assets/img/logo-spitex-heitersberg.svg",
+    "logo_weiss": "assets/img/logo-spitex-heitersberg-weiss.svg",
+    "farben": {
+      "blau": "#154F90",
+      "blau_tief": "#0E3563",
+      "gruen": "#6FA83A",
+      "gruen_hell": "#EAF3DF",
+      "creme": "#F8F6F1"
+    }
+  },
+
+  "kontakt": {
+    "telefon": "056 481 70 80",
+    "telefon_link": "+41564817080",
+    "email": "info@spitex-heitersberg.ch",
+    "email_hin": "spitex-heitersberg@hin.ch",
+    "email_hin_psychiatrie": "psychiatrie-heitersberg@hin.ch",
+    "email_personal": "personal@spitex-heitersberg.ch",
+    "strasse": "Industriestrasse 12",
+    "zusatz": "2. Stock",
+    "plz_ort": "5507 Mellingen",
+    "opan": "https://opancare.ch/de/anmeldung/spitex/1010000086000/spitex-heitersberg/anmeldung-starten",
+    "opan_zuweisende": "https://www.opanspitex.ch/de/organisation/88/spitex-heitersberg",
+    "feedback": "https://forms.office.com/e/WxAsZFmJ4x?origin=lprLink",
+    "karte_osm": "https://www.openstreetmap.org/?mlat=47.410578&mlon=8.274840#map=17/47.410574/8.274840",
+    "karte_embed": "https://www.openstreetmap.org/export/embed.html?bbox=8.2688%2C47.4080%2C8.2808%2C47.4131&layer=mapnik&marker=47.410578%2C8.274840",
+    "route": "https://www.google.com/maps/dir/?api=1&destination=Industriestrasse+12,+5507+Mellingen"
+  },
+
+  "zeiten": {
+    "buero": [
+      { "tage": "Montag – Freitag", "zeit": "08.00 – 12.00 Uhr" },
+      { "tage": "Montag – Freitag", "zeit": "13.00 – 17.00 Uhr" }
+    ],
+    "leistungen": [
+      { "titel": "Pflegeleistungen", "tage": "Montag – Sonntag", "zeit": "07.00 – 22.00 Uhr", "hinweis": "Andere Zeiten auf Anfrage" },
+      { "titel": "Hauswirtschaft & Betreuung", "tage": "Montag – Freitag", "zeit": "08.00 – 17.00 Uhr", "hinweis": "Andere Zeiten auf Anfrage" },
+      { "titel": "Weitere Dienstleistungen", "tage": "", "zeit": "auf Anfrage", "hinweis": "" }
+    ]
+  },
+
+  "gemeinden": ["Bellikon", "Birmenstorf", "Fislisbach", "Künten", "Mägenwil", "Mellingen", "Niederrohrdorf", "Oberrohrdorf", "Remetschwil", "Stetten", "Tägerig", "Wohlenschwil"],
+
+  "social": [
+    { "name": "Instagram", "url": "https://www.instagram.com/spitexheitersberg/" },
+    { "name": "Facebook", "url": "https://www.facebook.com/profile.php?id=61574960788956" },
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/company/spitex-heitersberg" },
+    { "name": "TikTok", "url": "https://www.tiktok.com/@spitex.heitersberg" }
+  ],
+
+  "navigation": [
+    {
+      "text": "Angebote",
+      "link": "angebote.html",
+      "gruppe": "angebote",
+      "intro": "Pflege, Betreuung und Beratung bei Ihnen zu Hause – in 12 Gemeinden der Region Heitersberg.",
+      "kinder": [
+        { "text": "Pflege allgemein", "link": "pflege.html", "kurz": "Abklärung, Grundpflege, Behandlung" },
+        { "text": "Wund- und Fusspflege", "link": "wund-und-fusspflege.html", "kurz": "Durch diplomierte Wundexpertinnen" },
+        { "text": "Palliative Care", "link": "palliative-care.html", "kurz": "Begleitung im letzten Lebensabschnitt" },
+        { "text": "Psychiatrische Spitex", "link": "psychiatrische-spitex.html", "kurz": "Auch für Jugendliche ab 12 Jahren" },
+        { "text": "Betreuung & Hauswirtschaft", "link": "betreuung-hauswirtschaft.html", "kurz": "Hilfe im Alltag und im Haushalt" },
+        { "text": "Pflegende Angehörige", "link": "pflegende-angehoerige.html", "kurz": "Anstellung und Begleitung" },
+        { "text": "Weitere Dienstleistungen", "link": "weitere-dienstleistungen.html", "kurz": "Notruf, Hilfsmittel, Vermittlungen" },
+        { "text": "Für Fremdsprachige", "link": "fremdsprachige.html", "kurz": "Informationen in 13 Sprachen" },
+        { "text": "Tarife und Finanzierung", "link": "tarife.html", "kurz": "Wer welche Kosten übernimmt" }
+      ]
+    },
+    {
+      "text": "Über uns",
+      "link": "organisation.html",
+      "gruppe": "organisation",
+      "intro": "Eine Non-Profit-Organisation für rund 38’000 Einwohnende der Region Heitersberg.",
+      "kinder": [
+        { "text": "Unsere Organisation", "link": "organisation.html", "kurz": "12 Gemeinden, rund 120 Mitarbeitende" },
+        { "text": "Geschäftsstelle", "link": "geschaeftsstelle.html", "kurz": "Ihre Ansprechpersonen" },
+        { "text": "Vorstand", "link": "vorstand.html", "kurz": "Verein Spitex Heitersberg" },
+        { "text": "Qualitätsmanagement", "link": "qualitaet.html", "kurz": "Swiss Care Excellence Certificate" },
+        { "text": "Strategie 2027", "link": "strategie.html", "kurz": "Sieben Eckpunkte" },
+        { "text": "Verein und Spenden", "link": "verein-und-spenden.html", "kurz": "Mitglied werden, spenden" },
+        { "text": "Medien", "link": "medien.html", "kurz": "Monitor, Artikel, Jahresberichte" },
+        { "text": "Partner", "link": "partner.html", "kurz": "Unser Netzwerk" }
+      ]
+    },
+    { "text": "Für Zuweisende", "link": "zuweisende.html" },
+    { "text": "Jobs & Bildung", "link": "jobs.html" },
+    { "text": "Kontakt", "link": "kontakt.html" }
+  ],
+
+  "footer": {
+    "rechtstexte": [
+      { "text": "Impressum", "link": "impressum.html" },
+      { "text": "Datenschutz", "link": "datenschutz.html" }
+    ]
+  },
+
+  "personen": {
+    "claudia-wippl": { "name": "Claudia Wippl", "funktion": "Geschäftsführerin", "email": "claudia.wippl@spitex-heitersberg.ch" },
+    "eliane-bettoli": { "name": "Eliane Bettoli", "funktion": "Leiterin Team Psychiatrie, stellvertretende Geschäftsführerin", "email": "eliane.bettoli@spitex-heitersberg.ch" },
+    "monika-goldinger": { "name": "Monika Goldinger", "funktion": "Leiterin Somatik & Pflegeentwicklung", "email": "monika.goldinger@spitex-heitersberg.ch" },
+    "andreas-mahler": { "name": "Andreas Mahler", "funktion": "Leiter Finanzen & Dienste", "email": "andreas.mahler@spitex-heitersberg.ch" },
+    "bettina-neukom": { "name": "Bettina Neukom", "funktion": "Leiterin Team Nord", "email": "bettina.neukom@spitex-heitersberg.ch" },
+    "britta-hartleb": { "name": "Britta Hartleb", "funktion": "Leiterin Team Ost", "email": "britta.hartleb@spitex-heitersberg.ch" },
+    "fabienne-bollinger": { "name": "Fabienne Bollinger", "funktion": "Leiterin Team Süd", "email": "fabienne.bollinger@spitex-heitersberg.ch" },
+    "noima-dufour": { "name": "Noïma Dufour", "funktion": "Leiterin Team West & Fachleitung Palliative Care", "email": "noima.dufour@spitex-heitersberg.ch" },
+    "sarah-staub": { "name": "Sarah Staub", "funktion": "Leiterin Team Betreuung & Hauswirtschaft", "email": "sarah.staub@spitex-heitersberg.ch" },
+    "nadin-peterhans": { "name": "Nadin Peterhans", "funktion": "Fachfrau Personal", "email": "personal@spitex-heitersberg.ch" },
+    "lisa-etter": { "name": "Lisa Etter", "funktion": "Fachfrau Personal", "email": "personal@spitex-heitersberg.ch" },
+    "sibylle-fehlmann": { "name": "Sibylle Fehlmann", "funktion": "Assistentin Personal", "email": "personal@spitex-heitersberg.ch" },
+    "manuela-jenzer": { "name": "Manuela Jenzer", "funktion": "Fachfrau Finanzen", "email": "manuela.jenzer@spitex-heitersberg.ch" },
+    "michele-schmidt": { "name": "Michèle Schmidt", "funktion": "Fachfrau Finanzen", "email": "michele.schmidt@spitex-heitersberg.ch" },
+    "lukshani-vigneswaran": { "name": "Lukshani Vigneswaran", "funktion": "Administration, Empfang & Telefon", "email": "lukshani.vigneswaran@spitex-heitersberg.ch" },
+    "stephanie-gartmann": { "name": "Stephanie Gartmann", "funktion": "Administration, Empfang & Telefon", "email": "stephanie.gartmann@spitex-heitersberg.ch" },
+    "anita-tschudy": { "name": "Anita Tschudy", "funktion": "Administration, Empfang & Telefon", "email": "anita.tschudy@spitex-heitersberg.ch" },
+    "brigitte-wunderlin": { "name": "Brigitte Wunderlin", "funktion": "Administration, Empfang & Telefon", "email": "brigitte.wunderlin@spitex-heitersberg.ch" },
+    "esther-vivarelli": { "name": "Esther Vivarelli", "funktion": "Fachfrau Marketing & Kommunikation", "email": "esther.vivarelli@spitex-heitersberg.ch" },
+    "sarina-wiehl": { "name": "Sarina Wiehl", "funktion": "Berufsbildungsverantwortliche", "email": "sarina.wiehl@spitex-heitersberg.ch" },
+    "daniela-hofmann": { "name": "Daniela Hofmann", "funktion": "Dipl. Pflegefachfrau, Fachleitung Wundmanagement", "email": "daniela.hofmann@spitex-heitersberg.ch" },
+    "lukas-fus": { "name": "Lukas Fus", "funktion": "Präsident", "email": "lukas.fus@spitex-heitersberg.ch" },
+    "thomas-widmer": { "name": "Thomas Widmer", "funktion": "Vizepräsident" },
+    "barbara-fischer": { "name": "Barbara Fischer", "funktion": "Vorstandsmitglied" },
+    "gaby-forss": { "name": "Gaby Forss", "funktion": "Vorstandsmitglied" },
+    "heinz-jossi": { "name": "Heinz Jossi", "funktion": "Vorstandsmitglied" },
+    "monika-locher": { "name": "Monika Locher", "funktion": "Administration Vorstand" }
+  },
+
+  "stellen": [
+    { "titel": "Teamleitung Pflege", "pensum": "80–100%", "pdf": "/wp-content/uploads/2026/11/Stelleninserat_TL_Somatik.pdf" },
+    { "titel": "Fachleitung Palliative Care", "pensum": "60–80%", "pdf": "/wp-content/uploads/2026/11/Stelleninserat_Fachleitung_PaCa.pdf" },
+    { "titel": "Pflegefachperson HF / FH", "pensum": "60–100%", "pdf": "/wp-content/uploads/2026/11/Stelleninserat_Pflegefachperson_HF.pdf" },
+    { "titel": "Pflegefachperson HF, Schwerpunkt Psychiatrie", "pensum": "40–100%", "pdf": "/wp-content/uploads/2026/11/Stelleninserat_Pflegefachperson_Psychiatrie.pdf" },
+    { "titel": "Pflegefachperson HF / FaGe für Abend- und Wochenenddienste", "pensum": "", "pdf": "/wp-content/uploads/2026/11/Stelleninserat_Pflegefachperson_HF_FaGe_Abend.pdf" },
+    { "titel": "Fachperson Gesundheit EFZ", "pensum": "60–100%", "pdf": "/wp-content/uploads/2026/11/Stelleninserat_FaGe.pdf" },
+    { "titel": "Fachperson Gesundheit EFZ mit Zusatzaufgabe Planung", "pensum": "60–100%", "pdf": "/wp-content/uploads/2026/11/Stelleninserat_FaGe_Planungsaufgaben.pdf" },
+    { "titel": "Leitung Betreuung und Hauswirtschaft", "pensum": "80–100%", "pdf": "/wp-content/uploads/2026/11/Stelleninserat-Leitung-BHW.pdf" },
+    { "titel": "Mitarbeiter/in Betreuung und Hauswirtschaft", "pensum": "40–60%", "pdf": "/wp-content/uploads/2026/11/Stelleninserat_Hauswirtschaft.pdf" },
+    { "titel": "Fachperson Personal (Payroll / Sozialversicherungen)", "pensum": "50%", "pdf": "/wp-content/uploads/2026/11/Stelleninserat_HR.pdf" }
+  ],
+
+  "ausbildungen": [
+    { "titel": "Ausbildungsplatz Fachperson Gesundheit EFZ", "pensum": "ab Sommer 2027", "pdf": "/wp-content/uploads/2026/11/Stelleninserat_Ausbildungsplatz_FaGe.pdf" },
+    { "titel": "Ausbildungsplatz Pflegefachperson HF", "pensum": "ab Frühling oder Herbst 2027", "pdf": "/wp-content/uploads/2026/11/Stelleninserat_Ausbildungsplatz_HF.pdf" }
+  ],
+
+  "startseite": {
+    "titel": "Spitex Heitersberg – Pflege und Betreuung zu Hause",
+    "meta": "Spitex Heitersberg: Pflege, Betreuung und Hauswirtschaft zu Hause in Bellikon, Birmenstorf, Fislisbach, Künten, Mägenwil, Mellingen, Nieder- und Oberrohrdorf, Remetschwil, Stetten, Tägerig und Wohlenschwil.",
+    "hero": {
+      "eyebrow": "Spitex Heitersberg · Überall für alle",
+      "titel": "Pflege und Betreuung, die zu Ihnen nach Hause kommt.",
+      "text": "Damit Sie selbstbestimmt und sicher in Ihren eigenen vier Wänden leben können – mit gut ausgebildeten Fachpersonen, die sich Zeit für Sie nehmen.",
+      "bild": "pflege",
+      "bild_alt": "Eine Pflegefachfrau der Spitex Heitersberg sitzt mit einer älteren Klientin an deren Küchentisch",
+      "karte_titel": "Täglich für Sie da",
+      "karte_text": "Pflege von Montag bis Sonntag, 07.00 – 22.00 Uhr"
+    },
+    "fakten": [
+      { "zahl": "12", "text": "Gemeinden in der Region Heitersberg" },
+      { "zahl": "38’000", "text": "Einwohnende, für die wir da sind" },
+      { "zahl": "120", "text": "Mitarbeitende in Pflege, Betreuung und Administration" },
+      { "zahl": "7 Tage", "text": "Pflege pro Woche, von 07.00 bis 22.00 Uhr" }
+    ],
+    "einstiege": {
+      "titel": "Wie können wir Ihnen helfen?",
+      "liste": [
+        { "icon": "haus", "titel": "Ich brauche Unterstützung zu Hause", "text": "Pflege, Betreuung oder Hilfe im Haushalt – für Sie selbst oder eine nahestehende Person.", "link": "angebote.html", "linktext": "Angebote ansehen" },
+        { "icon": "herz", "titel": "Ich pflege eine angehörige Person", "text": "Wir beraten Sie, entlasten Sie und können Sie für die Pflege auch anstellen.", "link": "pflegende-angehoerige.html", "linktext": "Mehr erfahren" },
+        { "icon": "stethoskop", "titel": "Ich bin Ärztin, Arzt oder Fachperson", "text": "Anmeldung über OPAN oder HIN, ärztlicher Auftrag und Ansprechpersonen.", "link": "zuweisende.html", "linktext": "Infos für Zuweisende" },
+        { "icon": "koffer", "titel": "Ich suche eine Stelle oder Lehrstelle", "text": "Rund 120 Kolleginnen und Kollegen freuen sich auf Verstärkung.", "link": "jobs.html", "linktext": "Offene Stellen" }
+      ]
+    },
+    "angebote": {
+      "eyebrow": "Unsere Angebote",
+      "titel": "Kompetent auch in komplexen Situationen.",
+      "text": "Von chronischen Erkrankungen über Wundversorgung und Demenz bis zu psychischen Erkrankungen: Unsere spezialisierten Fachpersonen arbeiten eng mit Spital, Haus- und Facharzt, Therapeuten, Seelsorge und Entlastungsdiensten zusammen.",
+      "karten": [
+        { "titel": "Pflege allgemein", "text": "Bedarfsabklärung, Grundpflege, Untersuchung und Behandlung – zu Hause.", "link": "pflege.html", "bild": "angebote" },
+        { "titel": "Wund- und Fusspflege", "text": "Diplomierte Wundexpertinnen für akute, chronische und komplexe Wunden.", "link": "wund-und-fusspflege.html", "bild": "wundpflege" },
+        { "titel": "Betreuung & Hauswirtschaft", "text": "Begleitung, Einkäufe, Mahlzeiten, Wäsche und Reinigung.", "link": "betreuung-hauswirtschaft.html", "bild": "hauswirtschaft" },
+        { "titel": "Palliative Care", "text": "Würdevolle Pflege bis zum Lebensende im gewohnten Umfeld.", "link": "palliative-care.html", "bild": "palliative" },
+        { "titel": "Psychiatrische Spitex", "text": "Partnerschaftliche Begleitung – auch für Jugendliche ab 12 Jahren.", "link": "psychiatrische-spitex.html", "bild": "psychiatrie" },
+        { "titel": "Pflegende Angehörige", "text": "Fachliche und psychosoziale Begleitung bei einer Anstellung.", "link": "pflegende-angehoerige.html", "bild": "angehoerige" }
+      ],
+      "weitere": [
+        { "text": "Weitere Dienstleistungen", "link": "weitere-dienstleistungen.html" },
+        { "text": "Für Fremdsprachige", "link": "fremdsprachige.html" },
+        { "text": "Tarife und Finanzierung", "link": "tarife.html" }
+      ]
+    },
+    "umzug": {
+      "eyebrow": "Neuer Standort",
+      "titel": "Wir sind umgezogen.",
+      "text": "Die Spitex Heitersberg ist an einen neuen Standort gezogen. Die Räumlichkeiten bieten mehr Platz für unser Team und schaffen gute Voraussetzungen für effiziente Abläufe und eine weiterhin verlässliche Zusammenarbeit.",
+      "hinweis": "Telefonnummer und E-Mail-Adresse bleiben unverändert.",
+      "bild": "standort-mellingen",
+      "bild_alt": "Das neue Gebäude an der Industriestrasse 12 in Mellingen"
+    },
+    "qualitaet": {
+      "eyebrow": "Ausgezeichnete Qualität",
+      "titel": "Als erste öffentliche Spitex im Kanton Aargau zertifiziert.",
+      "text": "Seit dem 3. Januar 2024 trägt die Spitex Heitersberg das «Swiss Care Excellence Certificate» der concret AG. Es bestätigt ein professionelles, auf die Bedürfnisse unserer Klientinnen und Klienten ausgerichtetes Qualitätsmanagement in der Pflege.",
+      "zitat": "Den Verantwortlichen der Spitex Heitersberg ist es gelungen, im Prozess zur Zertifizierung die Mitarbeitenden aktiv einzubeziehen. Damit wird die gute Qualität der Pflege tagtäglich bei den Klient:innen gelebt.",
+      "zitat_autor": "Elsbeth Luginbühl",
+      "zitat_rolle": "Geschäftsführerin concret AG",
+      "links": [
+        { "text": "Qualitätsmanagement", "link": "qualitaet.html" },
+        { "text": "Medienmitteilung (PDF)", "doc": "/wp-content/uploads/2024/01/Medienmitteilung-Zertifizierung-Januar-2024.pdf" }
+      ]
+    },
+    "aktuelles": {
+      "eyebrow": "Aktuelles",
+      "titel": "Neuigkeiten aus der Spitex Heitersberg",
+      "beitraege": [
+        { "kategorie": "Newsletter", "titel": "Der Monitor 2/26 ist da", "text": "Im Fokus: die Gesundheit unserer Mitarbeitenden. Ausserdem unterstützt Labradorhündin Mayla neu unser Psychiatrieteam – und wir geben einen Ausblick auf den Umzug nach Mellingen.", "bild": "monitor", "linktext": "Monitor lesen (PDF)", "doc": "/wp-content/uploads/2026/09/Spitex_Monitor_2-26.pdf" },
+        { "kategorie": "Lehrstelle", "titel": "Lehrstelle als Fachperson Gesundheit", "text": "Du interessierst Dich für Gesundheit und arbeitest gerne mit Menschen? Starte Deine Ausbildung im Sommer 2027 und werde Teil unseres Teams.", "bild": "ausbildung-fage", "linktext": "Zum Inserat (PDF)", "doc": "/wp-content/uploads/2026/11/Stelleninserat_Ausbildungsplatz_FaGe.pdf" },
+        { "kategorie": "Ausbildung", "titel": "Ausbildungsplatz Pflegefachperson HF", "text": "Verbinde Dein HF-Studium mit vielseitiger Praxiserfahrung – berufsbegleitend ab Frühling oder Herbst 2027.", "bild": "ausbildung-hf", "linktext": "Zum Inserat (PDF)", "doc": "/wp-content/uploads/2026/11/Stelleninserat_Ausbildungsplatz_HF.pdf" },
+        { "kategorie": "Pflegende Angehörige", "titel": "Eine Bereicherung für alle", "text": "Wir begleiten pflegende Angehörige bei einer Anstellung professionell – fachlich und psychosozial. Regelmässige Beratungsgespräche sichern die Pflegequalität.", "bild": "angehoerige", "linktext": "Zum Prospekt (PDF)", "doc": "/wp-content/uploads/2025/03/Factsheet_PflegendeAngehoerige.pdf" },
+        { "kategorie": "Berufsbildung", "titel": "Aktive Förderin des Berufsnachwuchses", "text": "Wir fördern junge Talente, stärken den Berufsstand, sichern qualifizierte Fachkräfte und vernetzen Bildung und Praxis.", "bild": "ausbildung-fage", "marke": "marken/foerderkreis-2026.webp", "linktext": "Berufsbildung", "link": "jobs.html#berufsbildung" },
+        { "kategorie": "Wiedereinstieg", "titel": "Sattelfest zurück in die Pflege", "text": "Michaela Bicker hat den Kurs «Wiedereinstieg Pflege HF» besucht und berichtet in der AZ ausführlich darüber.", "bild": "wiedereinstieg", "linktext": "Zum Artikel (PDF)", "doc": "/wp-content/uploads/2023/11/20231116_Artikel-AZ-Wiedereinstieg-Pflege-HF.pdf" }
+      ]
+    },
+    "jobs": {
+      "eyebrow": "Arbeiten bei uns",
+      "titel": "Wir suchen Dich.",
+      "text": "Zur Verstärkung unseres wachsenden Teams suchen wir engagierte Menschen in Pflege, Betreuung und Administration. Unsere Zusammenarbeit basiert auf Vertrauen, Achtung, Offenheit und Toleranz.",
+      "bild": "gespraech",
+      "bild_alt": "Eine Pflegefachfrau der Spitex Heitersberg im Gespräch mit einer Klientin"
+    }
+  },
+
+  "seiten": {
+    "angebote": {
+      "titel": "Angebote und Dienstleistungen",
+      "meta": "Pflege, Wundpflege, Palliative Care, Psychiatrische Spitex, Betreuung und Hauswirtschaft der Spitex Heitersberg – bei Ihnen zu Hause.",
+      "gruppe": "angebote",
+      "eyebrow": "Angebote",
+      "h1": "Hilfe und Pflege zu Hause",
+      "lead": "Ihre Gesundheit und Ihr Wohlergehen liegen uns am Herzen. Dank gut ausgebildeten und spezialisierten Mitarbeitenden stellen wir auch in komplexen und instabilen Situationen eine hochwertige Pflege und Betreuung sicher.",
+      "bild": "angebote",
+      "bild_alt": "Eine Spitex-Mitarbeiterin bei der Fusspflege eines Klienten in dessen Wohnung",
+      "bloecke": [
+        { "typ": "angebote_raster" },
+        { "typ": "text", "titel": "Breites Fachwissen, gut vernetzt", "html": [
+          "Unsere ausgewiesenen Fachpersonen verfügen über vielfältiges Know-how: von chronischen Erkrankungen, Palliativpflege, Wundversorgung und Demenz bis hin zu psychischen Erkrankungen und ganzheitlicher Betreuung.",
+          "Wir arbeiten interdisziplinär und mit verschiedenen Fachstellen zusammen – Spital, Haus- und Facharzt, Therapeuten, Seelsorgern und Entlastungsdiensten – und gewährleisten den Informationsfluss zwischen allen Beteiligten."
+        ] },
+        { "typ": "gebiet", "titel": "Überall für alle" },
+        { "typ": "zeiten", "titel": "Wir stehen zu Ihrer Verfügung" }
+      ],
+      "seitenleiste": {
+        "anmeldung": true,
+        "downloads": [ { "text": "Prospekt Kurzportrait", "info": "PDF, 203 KB", "doc": "/wp-content/uploads/2026/11/Factsheet_Kurzportrait.pdf" } ]
+      }
+    },
+
+    "pflege": {
+      "titel": "Pflege allgemein",
+      "meta": "Abklärung, Beratung, Grundpflege, Untersuchung und Behandlung zu Hause – die Pflegeleistungen der Spitex Heitersberg.",
+      "gruppe": "angebote",
+      "eyebrow": "Angebote",
+      "h1": "Pflege allgemein",
+      "lead": "Unsere Mitarbeitenden erbringen für Sie im Bereich Pflege umfassende Dienstleistungen – täglich von 07.00 bis 22.00 Uhr.",
+      "bild": "pflege",
+      "bild_alt": "Eine Pflegefachfrau mit einer älteren Klientin am Tisch",
+      "bloecke": [
+        { "typ": "liste", "titel": "Abklärung, Beratung und Koordination", "punkte": [
+          "Bedarfsabklärung zu Pflegebedarf und Einsatz von Hilfsmitteln, Abklärung zu Behandlungen und Medikamentenverordnungen",
+          "Beratung für Klientinnen und Klienten sowie deren Angehörige im Umgang mit Krankheitssymptomen",
+          "Koordination von komplexen und instabilen Pflegesituationen",
+          "Koordination und Vermittlung von Mahlzeiten-, Betreuungs- und Fahrdiensten",
+          "Beratung bei der Suche nach passenden Anschlusslösungen"
+        ] },
+        { "typ": "liste", "titel": "Grundpflege", "punkte": [
+          "Hilfe bei der Mund- und Körperpflege, Hilfe beim An- und Auskleiden",
+          "Beine einbinden, Kompressionsstrümpfe anlegen",
+          "Lagern, Mobilisation und Bewegungsübungen",
+          "Dekubitusprophylaxe",
+          "Unterstützung beim Essen und Trinken"
+        ] },
+        { "typ": "liste", "titel": "Untersuchung und Behandlung", "punkte": [
+          "Messung der Vitalzeichen (Puls, Blutdruck, Temperatur, Atem, Gewicht)",
+          "Bestimmung des Blutzuckers",
+          "Vorbereiten und Verabreichen von Medikamenten",
+          "Wundversorgung",
+          "Massnahmen zur Atemtherapie",
+          "Pflegerische Massnahmen und Versorgung bei künstlichem Darmausgang (Stoma)",
+          "Verabreichen von Infusionen und Nährlösungen"
+        ] }
+      ],
+      "seitenleiste": {
+        "kontakt": { "person": "monika-goldinger", "titel": "Kontakt Pflege" },
+        "anmeldung": true,
+        "downloads": [ { "text": "Prospekt Kurzportrait", "info": "PDF, 203 KB", "doc": "/wp-content/uploads/2026/11/Factsheet_Kurzportrait.pdf" } ]
+      }
+    },
+
+    "wund-und-fusspflege": {
+      "titel": "Wund- und Fusspflege",
+      "meta": "Professionelle Wundpflege und Beratung Fusspflege zu Hause – durch diplomierte Wundexpertinnen der Spitex Heitersberg.",
+      "gruppe": "angebote",
+      "eyebrow": "Angebote",
+      "h1": "Professionelle Wundpflege in Ihrem Zuhause",
+      "lead": "Die Behandlung und Beratung bei akuten, chronischen und komplexen Wunden erbringen unsere diplomierten Wundexpertinnen gemeinsam mit Pflegefachpersonen bei Ihnen zu Hause.",
+      "bild": "wundpflege",
+      "bild_alt": "Eine Wundexpertin der Spitex Heitersberg versorgt das Bein einer Klientin",
+      "bloecke": [
+        { "typ": "text", "html": [
+          "Professionelle Wundpflege lindert Schmerzen und minimiert Komplikationen. Unsere Wundexpertinnen beraten Sie zugleich kompetent, persönlich und individuell – auch zu Ernährung, Hygiene und Hautpflege."
+        ] },
+        { "typ": "text", "titel": "Zusammenarbeit und Kooperationen", "html": [
+          "Nach einer umfassenden Wunddiagnostik legen wir die Behandlung in enger Zusammenarbeit mit der behandelnden Ärztin oder dem behandelnden Arzt, dem Wundambulatorium (KSB) oder weiteren medizinischen Fachpersonen fest. Wir setzen uns für einen optimalen Informationsfluss zwischen allen Beteiligten ein.",
+          "Unser Team von Wundexpertinnen steht auch Alters- und Pflegeheimen mit Beratung und individueller Wundbehandlung zur Verfügung."
+        ] },
+        { "typ": "liste", "titel": "Wir bieten folgende Behandlungen und Therapien an", "spalten": true, "punkte": [
+          "Behandlung akuter und chronischer Wunden",
+          "Behandlung onkologischer Wunden",
+          "Kompressionstherapie",
+          "VAC-Therapie",
+          "Stomapflege"
+        ] },
+        { "typ": "bild", "bild": "fusspflege", "alt": "Nackte Füsse auf einem Kiesweg" },
+        { "typ": "text", "titel": "Beratung Fusspflege", "html": [
+          "Fussgesundheit spielt eine entscheidende Rolle für Wohlbefinden und Mobilität – besonders dann, wenn die eigenen Möglichkeiten eingeschränkt sind. Mit unserer gezielten Beratung unterstützen wir Sie dabei, Ihre Füsse gesund zu erhalten und das passende Fusspflege-Angebot zu finden."
+        ] },
+        { "typ": "liste", "titel": "Unser Angebot umfasst", "nummeriert": true, "punkte": [
+          "Beratungsgespräch zur optimalen Pflege Ihrer Füsse.",
+          "Untersuchung Ihrer aktuellen Fussgesundheit, Erfassung von Risikofaktoren und Ableiten von Behandlungsempfehlungen.",
+          "Vermittlung des passenden Angebots – von einfachen Interventionen durch Mitarbeitende der Spitex bis zur Überweisung an eine spezialisierte Praxis in Ihrer Nähe.",
+          "Organisation des ersten Termins bei einer Fachperson für Fusspflege aus unserem Kooperationsnetz, bei Ihnen zu Hause oder in einer Praxis.",
+          "Fahrdienst zum ersten Termin."
+        ] },
+        { "typ": "hinweis", "titel": "Leistung und Abrechnung", "html": "Fusspflege wird – je nach Krankenkasse und Versicherungsabschluss – allenfalls von der Zusatzversicherung teilweise oder ganz übernommen. Wir empfehlen Ihnen, die Leistungen mit Ihrer Versicherung abzuklären." }
+      ],
+      "seitenleiste": {
+        "kontakt": { "person": "daniela-hofmann", "titel": "Kontakt Wund- und Fusspflege" },
+        "anmeldung": true,
+        "downloads": [
+          { "text": "Prospekt Wundpflege", "info": "PDF, 198 KB", "doc": "/wp-content/uploads/2026/11/Factsheet_Wundpflege.pdf" },
+          { "text": "Prospekt Fusspflege", "info": "PDF, 253 KB", "doc": "/wp-content/uploads/2026/11/Factsheet_Fusspflege.pdf" }
+        ]
+      }
+    },
+
+    "palliative-care": {
+      "titel": "Palliative Care",
+      "meta": "Palliative Care zu Hause: Pflege und Begleitung im letzten Lebensabschnitt durch die Spitex Heitersberg, mit nächtlichem Pikettdienst.",
+      "gruppe": "angebote",
+      "eyebrow": "Angebote",
+      "h1": "Pflege zu Hause im letzten Lebensabschnitt",
+      "lead": "Immer mehr Menschen möchten zu Hause sterben. Damit gewinnt die Palliative Care auch in der Spitex zunehmend an Bedeutung.",
+      "bild": "palliative",
+      "bild_alt": "Ein ruhiger Bergsee mit verschneiten Gipfeln im Hintergrund",
+      "bloecke": [
+        { "typ": "text", "titel": "Was Palliative Care bedeutet", "html": [
+          "Palliative Care hat zum Ziel, Menschen mit unheilbaren, lebensbedrohlichen oder chronisch fortschreitenden Krankheiten am Lebensende zu betreuen und zu behandeln. Sie strebt die optimale Linderung von belastenden Symptomen an und verbessert die Lebensqualität. Autonomie und Würde der Betroffenen sowie die Unterstützung bei der Krankheitsbewältigung stehen im Zentrum."
+        ] },
+        { "typ": "liste", "titel": "Unsere Zielsetzungen", "punkte": [
+          "Belastende körperliche Symptome wie Schmerzen, Atemnot, Übelkeit, Angst oder Verwirrung werden gelindert.",
+          "Wir unterstützen Sie, Ziele und Wünsche festzulegen und Entscheidungen in einer Patientenverfügung festzuhalten.",
+          "Wir beraten und unterstützen Sie und Ihre Angehörigen bei der Pflege und organisieren notwendige Hilfsmittel.",
+          "Angehörige werden während der Begleitung des kranken Menschen in dieser besonderen Situation unterstützt.",
+          "Wir arbeiten eng mit Spital, Hausarzt, Therapeuten, Seelsorgern und Entlastungsdiensten zusammen und gewährleisten den Informationsfluss zwischen allen Beteiligten."
+        ] },
+        { "typ": "text", "titel": "Unsere Leistungen", "html": [
+          "Das Angebot umfasst eine professionelle, ganzheitliche Pflege bis zum Lebensende in Ihrem gewohnten Umfeld. Gemeinsam mit Ihnen gewährleisten wir eine kompetente, einfühlsame und individuelle Pflege zu Hause, täglich von 07.00 bis 22.00 Uhr. <strong>In der letzten Lebensphase bieten wir zusätzlich nachts einen Pikettdienst an.</strong>",
+          "In speziellen palliativen Situationen arbeiten wir eng mit der spezialisierten «PalliativeSpitex» der Spitex Region Brugg zusammen."
+        ] },
+        { "typ": "zitat", "text": "Es geht nicht darum, dem Leben mehr Tage zu geben, sondern den Tagen mehr Leben.", "autor": "Cicely Saunders" }
+      ],
+      "seitenleiste": {
+        "kontakt": { "person": "noima-dufour", "titel": "Fragen zur Palliative Care" },
+        "anmeldung": true,
+        "downloads": [
+          { "text": "Prospekt Palliative Care in der Spitex", "info": "PDF, 250 KB", "doc": "/wp-content/uploads/2026/11/Factsheet_PalliativeCare.pdf" },
+          { "text": "Infobroschüre Palliative Betreuung am Lebensende", "info": "PDF, 1.5 MB", "doc": "/wp-content/uploads/2023/04/infobroschuere_palliative_betreuung_am_lebensende.pdf" }
+        ]
+      }
+    },
+
+    "psychiatrische-spitex": {
+      "titel": "Psychiatrische Spitex",
+      "meta": "Ambulante psychiatrische Beratung und Pflege der Spitex Heitersberg – für Erwachsene sowie Jugendliche ab 12 und junge Erwachsene bis 25 Jahre.",
+      "gruppe": "angebote",
+      "eyebrow": "Angebote",
+      "h1": "Wir begleiten Menschen auf ihrem Weg zu einem selbstbestimmten Leben",
+      "lead": "Mit spezialisierten Pflegefachpersonen bietet die Spitex Heitersberg umfassende ambulante psychiatrische Beratung und Pflege an.",
+      "bild": "psychiatrie",
+      "bild_alt": "Aufeinander gestapelte Steine am Meer",
+      "bloecke": [
+        { "typ": "text", "html": [
+          "Die ambulante psychiatrische Pflege verstehen wir als partnerschaftliche und lebenspraktische Unterstützung und Begleitung von Menschen mit psychischen Erkrankungen oder sozialen Problemen und Belastungen in ihrem Umfeld.",
+          "Wir verstehen uns auch als Bindeglied zwischen Beratungsstellen, Kliniken, Ärzten, Therapeuten, tagesklinischen Angeboten, betreutem Wohnen, weiteren psychosozialen Diensten und Angeboten in den Gemeinden."
+        ] },
+        { "typ": "hinweis", "titel": "Neu: Begleitung für Jugendliche und junge Erwachsene", "html": "Die Psychiatrische Spitex Heitersberg begleitet auch Jugendliche ab 12 Jahren und junge Erwachsene bis 25 Jahre in herausfordernden Lebenssituationen – verlässlich, alltagsnah und mit viel Erfahrung." },
+        { "typ": "liste", "titel": "Schwerpunkte, auf die wir uns fokussieren", "spalten": true, "punkte": [
+          "Förderung von Eigenpotenzial", "Hilfe zur Selbsthilfe", "Prävention", "Symptomkontrolle", "Bewältigung", "Psychoedukation", "Krisenmanagement", "Rückfallprophylaxe", "Zusammenarbeit mit involvierten Personen und Diensten", "Entlastungs- und Beratungsgespräche mit Angehörigen"
+        ] },
+        { "typ": "text", "titel": "Vorgehen und Planung", "html": [
+          "Den psychiatrischen Pflegebedarf erheben wir mittels evidenzbasierter Assessments und evaluieren ihn regelmässig. Die Beziehungsarbeit leben wir mit hoher Kontinuität im Bezugspersonensystem. Die Unterstützungsintervalle planen wir bedarfs- und situationsorientiert."
+        ] },
+        { "typ": "links", "titel": "Berichte und Artikel", "gruppen": [ { "links": [
+          { "text": "Matteo Surber – eine Stütze für die psychische Gesundheit", "doc": "/wp-content/uploads/2024/12/Spitex_PR_Matteo_Surber.pdf" },
+          { "text": "«Neuer Halt im Alltag» – Psychiatrische Spitex unterstützt bei Rückkehr ins Leben", "doc": "/wp-content/uploads/2024/12/Spitex_PR_Psychiatrische.pdf" },
+          { "text": "«Die psychiatrische Spitex – ein Anker im Sturm» (Zeitungsartikel)", "doc": "/wp-content/uploads/2023/04/zeitungsartikel_die_psychiatrische_spitex_ein_anker_im_sturm.pdf" }
+        ] } ] }
+      ],
+      "seitenleiste": {
+        "kontakt": { "person": "eliane-bettoli", "titel": "Kontakt Psychiatrische Spitex" },
+        "anmeldung": true,
+        "downloads": [
+          { "text": "Prospekt Psychiatrische Spitex", "info": "PDF, 247 KB", "doc": "/wp-content/uploads/2026/11/Factsheet_PsychiatrieSpitex.pdf" },
+          { "text": "Prospekt Psychiatrische Spitex U25", "info": "PDF, 178 KB", "doc": "/wp-content/uploads/2026/11/Factsheet_PsychiatrieSpitex_U25.pdf" },
+          { "text": "Bestätigung Datenschutz / Entbindungserklärung", "info": "PDF, 276 KB", "doc": "/wp-content/uploads/2023/03/bestaetigung_datenschutz_entbindungserklaerung.pdf" },
+          { "text": "Anmeldung PDAG für Psychiatrische Spitex", "info": "PDF, 56 KB", "doc": "/wp-content/uploads/2023/04/anmeldung_pdag_fuer_psychiatrische_spitex.pdf" }
+        ]
+      }
+    },
+
+    "betreuung-hauswirtschaft": {
+      "titel": "Betreuung & Hauswirtschaft",
+      "meta": "Betreuung und Hauswirtschaft der Spitex Heitersberg: Begleitung, Einkäufe, Mahlzeiten, Wäsche und Reinigung – für ein selbstbestimmtes Leben zu Hause.",
+      "gruppe": "angebote",
+      "eyebrow": "Angebote",
+      "h1": "Für ein selbstbestimmtes und erfülltes Leben zu Hause",
+      "lead": "Unser engagiertes Team unterstützt Sie oder Ihre Angehörigen mit vielfältigen Dienstleistungen rund um Betreuung und Hauswirtschaft – sicher, würdevoll und in Ihrer vertrauten Umgebung.",
+      "bild": "hauswirtschaft",
+      "bild_alt": "Eine Mitarbeiterin der Hauswirtschaft reinigt den Boden, während eine Klientin am Fenster Wäsche aufhängt",
+      "bloecke": [
+        { "typ": "liste", "titel": "Wir unterstützen Sie in vielfältigen Lebenssituationen", "spalten": true, "punkte": [
+          "bei akuten und chronischen Erkrankungen",
+          "nach Unfällen und Operationen",
+          "während der Schwangerschaft und nach der Geburt",
+          "in Krisensituationen und bei psychischen Erkrankungen",
+          "bei alters- und behinderungsbedingten Einschränkungen",
+          "zur Entlastung pflegender Angehöriger"
+        ] },
+        { "typ": "karten", "titel": "Unser Angebot", "karten": [
+          { "titel": "Betreuung", "punkte": [
+            "Stundenweise Betreuung und Begleitung: soziale Kontakte, Bewegung und geistige Anregung, Gehbegleitung",
+            "Begleitete Einkäufe oder Übernahme der Einkäufe nach Ihren Bedürfnissen",
+            "Mahlzeiten zubereiten und gemeinsam essen"
+          ] },
+          { "titel": "Hauswirtschaft", "punkte": [
+            "Haushaltspflege nach Wochenbett, Spitalaufenthalt oder Kur",
+            "Alltägliche Reinigungsarbeiten im Sinne eines Wochenkehrs",
+            "Wäschepflege",
+            "Begleitete Einkäufe oder Übernahme der Einkäufe für den täglichen Bedarf",
+            "Pflanzenpflege im Haushalt"
+          ] }
+        ] },
+        { "typ": "karten", "karten": [
+          { "titel": "Zeiten", "text": "Unsere Betreuungsdienstleistungen erbringen wir in der Regel montags bis freitags zwischen 08.00 und 17.00 Uhr." },
+          { "titel": "Kosten", "text": "Die Kosten entnehmen Sie der aktuellen Tarifübersicht. Vereinsmitglieder profitieren von einem vergünstigten Tarif.", "link": "tarife.html", "linktext": "Tarife und Finanzierung" }
+        ] }
+      ],
+      "seitenleiste": {
+        "kontakt": { "person": "sarah-staub", "titel": "Kontakt Betreuung" },
+        "anmeldung": true,
+        "downloads": [
+          { "text": "Prospekt Betreuung", "info": "PDF, 203 KB", "doc": "/wp-content/uploads/2026/11/Factsheet_Betreuung.pdf" },
+          { "text": "Prospekt Hauswirtschaft", "info": "PDF, 203 KB", "doc": "/wp-content/uploads/2026/11/Factsheet_Hauswirtschaft.pdf" }
+        ]
+      }
+    },
+
+    "pflegende-angehoerige": {
+      "titel": "Pflegende Angehörige",
+      "meta": "Pflegende Angehörige können sich bei der Spitex Heitersberg für die Grund- und Behandlungspflege anstellen lassen – mit fachlicher und psychosozialer Begleitung.",
+      "gruppe": "angebote",
+      "eyebrow": "Angebote",
+      "h1": "Eine gute Zusammenarbeit mit pflegenden Angehörigen ist für alle eine Bereicherung",
+      "lead": "Ihre Arbeit ist ein unverzichtbarer Teil des Gesundheits- und Sozialsystems. Sie ermöglicht vielen Menschen, in ihrer gewohnten Umgebung zu leben und eine persönliche, liebevolle Pflege zu erfahren.",
+      "bild": "angehoerige",
+      "bild_alt": "Eine jüngere Frau kämmt einer älteren Frau liebevoll die Haare",
+      "bloecke": [
+        { "typ": "text", "html": [
+          "Wir begleiten pflegende Angehörige bei einer Anstellung professionell – sowohl fachlich als auch psychosozial. Regelmässige Beratungsgespräche sichern die Pflegequalität."
+        ] },
+        { "typ": "karten", "karten": [
+          { "titel": "Grundpflege", "text": "Pflegende Angehörige können sich für die Grundpflege anstellen lassen. Sie umfasst Hilfe und Unterstützung bei:", "punkte": [
+            "<strong>An- und Auskleiden</strong> – z. B. Kompressionsstrümpfe anlegen, Kleider wechseln",
+            "<strong>Körperpflege und Hygiene</strong> – z. B. Duschen, Zähneputzen",
+            "<strong>Mobilisation und Lagerung</strong> – z. B. Bewegungsübungen, Transfer vom Bett in den Rollstuhl, Dekubitusprophylaxe",
+            "<strong>Essen und Trinken</strong> – z. B. Mahlzeiten eingeben"
+          ] },
+          { "titel": "Behandlungspflege", "text": "Mit einer pflegerischen Berufsausbildung können Sie zusätzlich für die Behandlungspflege angestellt werden:", "punkte": [
+            "<strong>Versorgung von Wunden</strong> – z. B. Verbände anlegen oder Wunden säubern",
+            "<strong>Verabreichung von Medikamenten</strong> – z. B. Infusionen und Spritzen vorbereiten und verabreichen",
+            "<strong>Dekubitusbehandlung</strong> – z. B. Behandlung von Druckstellen"
+          ] }
+        ] },
+        { "typ": "hinweis", "titel": "Wünschen Sie eine unverbindliche Beratung?", "html": "Bei Fragen zur Anstellung als pflegende Angehörige beraten wir Sie gerne: Telefon <a href=\"tel:+41564817080\">056 481 70 80</a> oder <a href=\"mailto:info@spitex-heitersberg.ch\">info@spitex-heitersberg.ch</a>. Weitere Informationen und die Voraussetzungen für eine Anstellung finden Sie im Factsheet." }
+      ],
+      "seitenleiste": {
+        "anmeldung": true,
+        "downloads": [ { "text": "Factsheet «Pflegende Angehörige»", "info": "PDF, 199 KB", "doc": "/wp-content/uploads/2026/11/Factsheet_PflegendeAngehoerige.pdf" } ]
+      }
+    },
+
+    "weitere-dienstleistungen": {
+      "titel": "Weitere Dienstleistungen",
+      "meta": "Spitex-Notruf, Hilfsmittel, Pflegeprodukte, Fahr-, Entlastungs- und Mahlzeitendienste: ergänzende Angebote und Vermittlungen der Spitex Heitersberg.",
+      "gruppe": "angebote",
+      "eyebrow": "Angebote",
+      "h1": "Ergänzende Angebote und Vermittlungen",
+      "lead": "Neben Pflege und Hauswirtschaft erbringen wir gerne weitere Dienstleistungen für unsere Klientinnen und Klienten. Zögern Sie nicht, uns anzufragen.",
+      "bild": "weitere-dienstleistungen",
+      "bild_alt": "Eine Mitarbeiterin der Administration mit Headset am Telefon",
+      "bloecke": [
+        { "typ": "liste", "titel": "Wir beraten, organisieren und vermitteln für Sie auch", "spalten": true, "punkte": [
+          "Spitex-Notruf", "Hilfsmittel (Krankenmobilien)", "Inkontinenzmaterial und Pflegeprodukte", "Fahr- und Entlastungsdienste", "Mahlzeitendienste", "Reinigungsinstitute"
+        ] },
+        { "typ": "aufruf", "titel": "Haben Sie eine Frage zu unseren Angeboten?", "text": "Wir sind montags bis freitags von 08.00 – 12.00 und 13.00 – 17.00 Uhr für Sie da.", "link": "kontakt.html", "linktext": "Kontakt aufnehmen" }
+      ],
+      "seitenleiste": {
+        "anmeldung": true,
+        "downloads": [ { "text": "Prospekt Spitex-Notruf", "info": "PDF, 228 KB", "doc": "/wp-content/uploads/2026/11/Factsheet_Spitex_Notruf.pdf" } ]
+      }
+    },
+
+    "fremdsprachige": {
+      "titel": "Für Fremdsprachige",
+      "meta": "Die Leistungen der Spitex und die Finanzierung, erklärt in 13 Sprachen – Merkblätter zum Herunterladen.",
+      "gruppe": "angebote",
+      "eyebrow": "Angebote",
+      "h1": "Die Spitex in 13 Sprachen",
+      "lead": "Die Leistungen der Spitex sowie die wichtigsten Informationen zur Finanzierung werden in 13 verschiedenen Sprachen erklärt.",
+      "bloecke": [
+        { "typ": "sprachen", "titel": "Merkblätter zum Herunterladen", "links": [
+          { "text": "Deutsch", "nativ": "Deutsch", "doc": "/wp-content/uploads/2023/10/Merkblatt-Deutsch.pdf" },
+          { "text": "Französisch", "nativ": "Français", "doc": "/wp-content/uploads/2023/10/Merkblatt-Franzoesisch.pdf" },
+          { "text": "Italienisch", "nativ": "Italiano", "doc": "/wp-content/uploads/2023/10/Merkblatt-Italienisch.pdf" },
+          { "text": "Englisch", "nativ": "English", "doc": "/wp-content/uploads/2023/10/Merkblatt-Englisch.pdf" },
+          { "text": "Albanisch", "nativ": "Shqip", "doc": "/wp-content/uploads/2023/10/Merkblatt-Albanisch.pdf" },
+          { "text": "Arabisch", "nativ": "العربية", "doc": "/wp-content/uploads/2023/10/Merkblatt-Arabisch.pdf" },
+          { "text": "Somalisch", "nativ": "Soomaali", "doc": "/wp-content/uploads/2026/11/Merkblatt-Somalisch.pdf" },
+          { "text": "Portugiesisch", "nativ": "Português", "doc": "/wp-content/uploads/2023/10/Merkblatt-Portugiesisch.pdf" },
+          { "text": "Serbisch", "nativ": "Srpski", "doc": "/wp-content/uploads/2023/10/Merkblatt-Serbisch.pdf" },
+          { "text": "Spanisch", "nativ": "Español", "doc": "/wp-content/uploads/2023/10/Merkblatt-Spanisch.pdf" },
+          { "text": "Tamil", "nativ": "தமிழ்", "doc": "/wp-content/uploads/2023/10/Merkblatt-Tamil.pdf" },
+          { "text": "Türkisch", "nativ": "Türkçe", "doc": "/wp-content/uploads/2023/10/Merkblatt-Tuerkisch.pdf" },
+          { "text": "Ukrainisch", "nativ": "Українська", "doc": "/wp-content/uploads/2023/10/Merkblatt-Ukrainisch.pdf" }
+        ] }
+      ],
+      "seitenleiste": {
+        "anmeldung": true,
+        "downloads": [ { "text": "Prospekt Kurzportrait", "info": "PDF, 170 KB", "doc": "/wp-content/uploads/2023/04/prospekt_kurzportrait.pdf" } ]
+      }
+    },
+
+    "tarife": {
+      "titel": "Tarife und Finanzierung",
+      "meta": "Wer bezahlt die Spitex? Anteile von Krankenkasse, Klientin/Klient und Gemeinden für Pflege, Hauswirtschaft und Betreuung bei der Spitex Heitersberg.",
+      "gruppe": "angebote",
+      "eyebrow": "Angebote",
+      "h1": "Tarife und Finanzierung",
+      "lead": "Die Finanzierung unserer Dienstleistungen erfolgt gemäss den gesetzlichen Bestimmungen und gemäss Leistungsvereinbarung mit den Vertragsgemeinden im Einzugsgebiet.",
+      "bild": "tarife",
+      "bild_alt": "Ein Stethoskop liegt auf Dokumenten neben einem Laptop",
+      "bloecke": [
+        { "typ": "finanzierung", "titel": "Pflege", "teile": [
+          { "titel": "Krankenkasse", "text": "Artikel 7 der Krankenpflege-Leistungsverordnung (KLV) regelt, welche Pflegeleistungen zu welchem Preis übernommen werden. Die Grundversicherung übernimmt die Pflegekosten (abzüglich Franchise und Selbstbehalt), wenn eine ärztliche Anordnung vorliegt." },
+          { "titel": "Klientin / Klient", "text": "Die Patientenbeteiligung im Kanton Aargau beträgt 20 % der gesetzlich im KLV festgelegten Preise, maximal <strong>CHF 15.35 pro Tag</strong>. Sie kommt zu Selbstbehalt und Franchise hinzu." },
+          { "titel": "Gemeinden", "text": "Die finanzielle Unterstützung durch die angeschlossenen Gemeinden erfolgt gemäss Leistungsvereinbarung." }
+        ] },
+        { "typ": "finanzierung", "titel": "Hauswirtschaft", "teile": [
+          { "titel": "Krankenkasse", "text": "Hauswirtschaftliche Leistungen werden übernommen, wenn eine entsprechende Zusatzversicherung besteht. Auch hier ist eine ärztliche Anordnung erforderlich." },
+          { "titel": "Klientin / Klient", "text": "Ohne Zusatzversicherung tragen Klientinnen und Klienten die Kosten selbst. Vereinsmitglieder profitieren von einem vergünstigten Tarif. Pro Einsatztag wird eine Wegpauschale verrechnet." },
+          { "titel": "Gemeinden", "text": "Die finanzielle Unterstützung durch die angeschlossenen Gemeinden erfolgt gemäss Leistungsvereinbarung." }
+        ] },
+        { "typ": "karten", "karten": [
+          { "titel": "Betreuung", "text": "Gerne unterstützen wir Sie auch mit Betreuungsangeboten. Gemäss Leistungsvereinbarung mit den Gemeinden stellen wir dafür einen kostendeckenden Tarif in Rechnung. Vereinsmitglieder profitieren von einem vergünstigten Tarif. Pro Einsatztag wird eine Wegpauschale verrechnet." },
+          { "titel": "Weitere Dienstleistungen", "text": "Gerne unterstützen wir Sie mit weiteren Dienstleistungen wie dem Spitex-Notruf und unseren Vermittlungsangeboten.", "link": "weitere-dienstleistungen.html", "linktext": "Weitere Dienstleistungen" }
+        ] }
+      ],
+      "seitenleiste": {
+        "downloads": [ { "text": "Tarife 2026", "info": "PDF, 67 KB", "doc": "/wp-content/uploads/2026/05/Tarife_2026.pdf" } ],
+        "verein": true,
+        "anmeldung": true
+      }
+    },
+
+    "zuweisende": {
+      "titel": "Infos für Zuweisende",
+      "meta": "Informationen für Hausärztinnen, Spitäler und Kliniken: Anmeldung bei der Spitex Heitersberg über OPAN, HIN-Mail oder Telefon.",
+      "eyebrow": "Für Zuweisende",
+      "h1": "Professionell unterstützt",
+      "lead": "Gemeinsam mit Hausärztinnen und Hausärzten, Fachärzten, Spitälern, Reha- und psychiatrischen Kliniken sowie ambulanten Diensten ermöglichen wir vielen Menschen, gut versorgt zu Hause zu wohnen.",
+      "bild": "zuweisende",
+      "bild_alt": "Hände von Pflegefachpersonen, die sich in der Mitte übereinanderlegen",
+      "bloecke": [
+        { "typ": "text", "titel": "Zusammenarbeit", "html": [
+          "Eine reibungslose Zusammenarbeit ist uns wichtig. Sie bildet ein tragfähiges Netz für unsere Klientinnen und Klienten und kann Spitaleinweisungen verhindern – gerade weil Polymorbidität und Komplexität in der ambulanten Pflege und Betreuung immer mehr zunehmen.",
+          "Mit einer erfolgreichen Zusammenarbeit und schlanken Schnittstellen setzen wir die Grundsätze «integrierte Versorgung» und «ambulant vor stationär» um."
+        ] },
+        { "typ": "schritte", "titel": "Erst die Anmeldung, dann die Bedarfsabklärung", "schritte": [
+          { "titel": "Anmeldung", "text": "Über OPAN, per HIN-Mail oder telefonisch – mit dem ärztlichen Spitex-Auftrag." },
+          { "titel": "Bedarfsabklärung", "text": "Unsere Fachpersonen klären den Bedarf an Pflege, Hauswirtschaft und Betreuung individuell ab – bei Bedarf in Rücksprache mit Ihnen." },
+          { "titel": "Kostenübernahme", "text": "Gerne unterstützen wir Sie auch bei Abklärungen zu möglichen Kostenübernahmen." }
+        ] },
+        { "typ": "karten", "titel": "Anmeldung", "karten": [
+          { "titel": "Durch Fachpersonen", "html": "<p><a href=\"mailto:spitex-heitersberg@hin.ch\">spitex-heitersberg@hin.ch</a><br><a href=\"mailto:psychiatrie-heitersberg@hin.ch\">psychiatrie-heitersberg@hin.ch</a><br>Telefon <a href=\"tel:+41564817080\">056 481 70 80</a></p>", "links": [
+            { "text": "OPAN (Zuweiseranmeldeplattform)", "url": "https://www.opanspitex.ch/de/organisation/88/spitex-heitersberg" },
+            { "text": "Ärztlicher Spitex-Auftrag (PDF)", "doc": "/wp-content/uploads/2023/04/aerztlicher_spitex-auftrag.pdf" }
+          ] },
+          { "titel": "Durch Privatpersonen", "html": "<p><a href=\"mailto:info@spitex-heitersberg.ch\">info@spitex-heitersberg.ch</a><br>Telefon <a href=\"tel:+41564817080\">056 481 70 80</a></p>", "links": [
+            { "text": "Online-Patientenanmeldung", "url": "https://opancare.ch/de/anmeldung/spitex/1010000086000/spitex-heitersberg/anmeldung-starten" },
+            { "text": "Kontaktformular", "link": "kontakt.html" }
+          ] }
+        ] }
+      ],
+      "seitenleiste": {
+        "downloads": [ { "text": "Prospekt Kurzportrait", "info": "PDF, 170 KB", "doc": "/wp-content/uploads/2023/11/Factsheet_Portrait.pdf" } ]
+      }
+    },
+
+    "jobs": {
+      "titel": "Jobs und Berufsbildung",
+      "meta": "Offene Stellen, Lehrstellen und Ausbildungsplätze bei der Spitex Heitersberg – einer modernen Arbeitgeberin mit rund 120 Mitarbeitenden.",
+      "eyebrow": "Jobs & Bildung",
+      "h1": "Arbeiten bei der Spitex Heitersberg",
+      "lead": "Suchst Du eine Stelle oder einen Ausbildungsplatz? Dann bist Du hier richtig. Wir sind eine moderne Arbeitgeberin für über 100 Mitarbeitende und bieten diverse Ausbildungsplätze in der Pflege an.",
+      "bild": "gespraech",
+      "bild_alt": "Eine Pflegefachfrau der Spitex Heitersberg im Gespräch mit einer Klientin",
+      "bloecke": [
+        { "typ": "text", "html": [
+          "Unsere Zusammenarbeit basiert auf Vertrauen, Achtung, Offenheit und Toleranz. Selbständigkeit und Eigenverantwortung sind uns ebenso wichtig wie professionelles und respektvolles Handeln. Wenn Du Dich damit identifizieren kannst und Dich in einem lebendigen Umfeld weiterentwickeln möchtest, bist Du bei uns richtig."
+        ] },
+        { "typ": "stellen", "id": "stellen", "titel": "Aktuelle Stellen", "intro": "Du suchst nicht nur einen Job, sondern eine Aufgabe, die Dich erfüllt und Dir Freude bereitet? Dann werde Teil der Spitex Heitersberg!", "nachtrag": "Ist Dein idealer Job nicht dabei? Wir freuen uns auch über Spontanbewerbungen an <a href=\"mailto:personal@spitex-heitersberg.ch\">personal@spitex-heitersberg.ch</a>." },
+        { "typ": "stellen", "quelle": "ausbildungen", "titel": "Aktuelle Ausbildungsplätze" },
+        { "typ": "text", "titel": "Unsere Mitarbeitenden sind unser wichtigstes Kapital", "html": [
+          "Wir setzen auf kontinuierliches Feedback – beim Eintritt, Austritt, Stellen- oder Vorgesetztenwechsel. Auch regelmässige «Pulsfühler» helfen, das Arbeitserlebnis zu verbessern.",
+          "Wir schaffen eine positive Arbeitsumgebung und setzen uns für Wohlbefinden und Arbeitszufriedenheit ein. Diverse Benefits anerkennen die Leistungen, Events und Aktivitäten fördern den Teamgeist. <a href=\"assets/img/fotos/benefits.jpg\">Unsere Benefits ansehen</a>"
+        ] },
+        { "typ": "personen", "titel": "Deine Ansprechpersonen Personal", "personen": ["lisa-etter", "nadin-peterhans", "sibylle-fehlmann"], "telefon": true },
+        { "typ": "trenner", "id": "berufsbildung", "eyebrow": "Berufsbildung", "titel": "Nachwuchsförderung liegt uns am Herzen" },
+        { "typ": "karten", "karten": [
+          { "titel": "Ausbildung", "text": "Wir bieten Ausbildungen auf verschiedenen Stufen an – vom eidgenössischen Fähigkeitszeugnis als Fachfrau / Fachmann Gesundheit bis zur Pflegefachperson HF." },
+          { "titel": "Wiedereinstieg in die Pflege", "text": "Für Pflegefachpersonen (FaGe / HF), die länger nicht mehr im Beruf tätig waren, bieten wir den sattelfesten Wiedereinstieg in die Pflege an." },
+          { "titel": "Schnuppertage", "text": "Du bist in der Berufswahl und möchtest einen Tag lang miterleben, wie der Alltag in der Spitex aussieht? Melde Dich für einen Schnuppertag und begleite eine unserer Fachpersonen Gesundheit." }
+        ] },
+        { "typ": "personen", "titel": "Fragen zu Lehrstellen, Schnuppertagen und Weiterbildung", "personen": ["sarina-wiehl"], "telefon": true },
+        { "typ": "links", "titel": "Weiterführende Links", "gruppen": [ { "links": [
+          { "text": "www.oda-gsag.ch (FaGe)", "url": "http://www.oda-gsag.ch" },
+          { "text": "www.hfgs.ch (Studium HF)", "url": "https://www.hfgs.ch" },
+          { "text": "www.zag.zh.ch (Studium HF)", "url": "http://www.zag.zh.ch" },
+          { "text": "www.careum.ch (Studium HF)", "url": "http://www.careum.ch" }
+        ] } ] },
+        { "typ": "hinweis", "titel": "Hinweis für Personalvermittlungen", "html": "Wir bitten um Verständnis, dass wir unaufgefordert eingereichte Dossiers von Personalvermittlungen für Temporär- oder Daueranstellungen nicht beantworten. Wünschen wir eine Zusammenarbeit, kommen wir auf Sie zu.", "leise": true }
+      ],
+      "seitenleiste": {
+        "kontakt": { "person": "lisa-etter", "titel": "Bewerbungen", "email": "personal@spitex-heitersberg.ch" },
+        "downloads": [
+          { "text": "Prospekt Berufsbildung", "info": "PDF, 189 KB", "doc": "/wp-content/uploads/2026/11/Factsheet_Berufsbildung.pdf" },
+          { "text": "Prospekt Wiedereinstieg Pflege HF", "info": "PDF", "doc": "/wp-content/uploads/2026/11/Factsheet_WEK.pdf" },
+          { "text": "Fachartikel Ausbildung Pflege", "info": "PDF, 0.4 MB", "doc": "/wp-content/uploads/2023/04/fachartikel_ausbildung_pflege.pdf" }
+        ]
+      }
+    },
+
+    "organisation": {
+      "titel": "Über unsere Organisation",
+      "meta": "Die Spitex Heitersberg ist eine Non-Profit-Organisation für rund 38’000 Einwohnende in 12 Gemeinden – und Arbeitgeberin für rund 120 Mitarbeitende.",
+      "gruppe": "organisation",
+      "eyebrow": "Über uns",
+      "h1": "In 12 Gemeinden im Einsatz",
+      "lead": "Die Spitex Heitersberg ist eine systemrelevante Non-Profit-Organisation, die für rund 38’000 Einwohnende der Region Heitersberg im Einsatz steht.",
+      "bild": "standort-mellingen",
+      "bild_alt": "Der neue Standort der Spitex Heitersberg in Mellingen",
+      "bloecke": [
+        { "typ": "text", "html": [
+          "Mit unseren Angeboten leisten wir einen massgebenden Beitrag zur Gesundheitsversorgung in 12 Gemeinden.",
+          "Gleichzeitig sind wir eine wichtige und moderne Arbeitgeberin für rund 120 Mitarbeitende und bieten diverse Ausbildungsplätze in der Pflege an – damit unsere Klientinnen und Klienten auch in Zukunft von gut ausgebildeten Fachpersonen gepflegt und betreut werden."
+        ] },
+        { "typ": "karte_gemeinden", "titel": "Unser Einzugsgebiet" },
+        { "typ": "liste", "titel": "Unsere Teams sind nach Region oder Fachgebiet zusammengesetzt", "spalten": true, "punkte": [
+          "Team Nord", "Team Ost", "Team Süd", "Team West", "Team Psychiatrie", "Team Palliative Care", "Team Hauswirtschaft"
+        ] },
+        { "typ": "unterseiten", "titel": "Mehr über uns" }
+      ],
+      "seitenleiste": {
+        "downloads": [
+          { "text": "Prospekt Kurzportrait", "info": "PDF, 170 KB", "doc": "/wp-content/uploads/2024/01/Factsheet_Portrait.pdf" },
+          { "text": "Jahresbericht 2025", "info": "PDF", "doc": "/wp-content/uploads/2026/05/Spitex_Heitersberg_JB2025.pdf" },
+          { "text": "Jahresbericht 2024", "info": "PDF, 2.2 MB", "doc": "/wp-content/uploads/2025/05/Spitex_Heitersberg_JB2024_web.pdf" },
+          { "text": "Prospekt Berufsbildung", "info": "PDF, 1.8 MB", "doc": "/wp-content/uploads/2024/01/Factsheet-Berufsbildung.pdf" }
+        ]
+      }
+    },
+
+    "geschaeftsstelle": {
+      "titel": "Geschäftsstelle",
+      "meta": "Geschäftsleitung, Teamleitungen, Finanzen & Dienste und Fachbereiche der Spitex Heitersberg – Ihre Ansprechpersonen mit E-Mail-Adresse.",
+      "gruppe": "organisation",
+      "eyebrow": "Über uns",
+      "h1": "Unsere Geschäftsstelle",
+      "lead": "Die Menschen hinter der Spitex Heitersberg. Sie erreichen alle Mitarbeitenden über unsere Hauptnummer 056 481 70 80 oder direkt per E-Mail.",
+      "breit": true,
+      "bloecke": [
+        { "typ": "personen", "titel": "Geschäftsleitung", "personen": ["claudia-wippl", "eliane-bettoli", "monika-goldinger", "andreas-mahler"] },
+        { "typ": "personen", "titel": "Kerndienste", "personen": ["bettina-neukom", "britta-hartleb", "fabienne-bollinger", "noima-dufour", "sarah-staub"] },
+        { "typ": "personen", "titel": "Finanzen & Dienste", "personen": ["nadin-peterhans", "lisa-etter", "sibylle-fehlmann", "manuela-jenzer", "michele-schmidt", "lukshani-vigneswaran", "stephanie-gartmann", "anita-tschudy", "brigitte-wunderlin"] },
+        { "typ": "personen", "titel": "Marketing & Kommunikation", "personen": ["esther-vivarelli"] },
+        { "typ": "personen", "titel": "Fachbereiche", "personen": ["sarina-wiehl", "noima-dufour", "daniela-hofmann"], "funktionen": { "noima-dufour": "Fachleitung Palliative Care", "daniela-hofmann": "Fachleitung Wundmanagement" } }
+      ]
+    },
+
+    "vorstand": {
+      "titel": "Vorstand",
+      "meta": "Der Vorstand des Vereins Spitex Heitersberg.",
+      "gruppe": "organisation",
+      "eyebrow": "Über uns",
+      "h1": "Der Vorstand der Spitex Heitersberg",
+      "lead": "Die Spitex Heitersberg ist als Verein organisiert. Der Vorstand legt die strategische Ausrichtung fest und begleitet die Geschäftsleitung.",
+      "breit": true,
+      "bloecke": [
+        { "typ": "personen", "personen": ["lukas-fus", "thomas-widmer", "barbara-fischer", "gaby-forss", "heinz-jossi", "monika-locher"] },
+        { "typ": "aufruf", "titel": "Werden Sie Mitglied", "text": "Mit einer Mitgliedschaft für Fr. 50.00 pro Jahr unterstützen Sie die Spitex in Ihrer Region – und profitieren von vergünstigten Tarifen.", "link": "verein-und-spenden.html", "linktext": "Verein und Spenden" }
+      ]
+    },
+
+    "qualitaet": {
+      "titel": "Qualitätsmanagement",
+      "meta": "Die Spitex Heitersberg ist als erste NPO-Spitex im Kanton Aargau mit dem Swiss Care Excellence Certificate für das Qualitätsmanagement Pflege zertifiziert.",
+      "gruppe": "organisation",
+      "eyebrow": "Über uns",
+      "h1": "Umfassende Qualität",
+      "lead": "Ein umfassendes Qualitätsdenken und das Arbeiten mit verbindlichen Standards sind die Grundlage all unserer Aufgaben. Konzepte und Standards überprüfen wir laufend und passen sie aktuellen Entwicklungen an.",
+      "bild": "qualitaet",
+      "bild_alt": "Ein Finger tippt auf ein lächelndes Symbol zwischen anderen Bewertungssymbolen",
+      "bloecke": [
+        { "typ": "zertifikat", "titel": "Qualität sichtbar machen", "html": [
+          "Die Spitex Heitersberg hat als erste NPO-Spitex im Kanton Aargau das Qualitätszertifikat für Qualitätsmanagement Pflege erhalten. Grundlage dafür sind die Normen des «Swiss Care Excellence Certificate». Verliehen wurde das Zertifikat am 3. Januar 2024 durch die concret AG.",
+          "Das Label bestätigt, dass die Spitex Heitersberg ein professionelles, auf den Bedarf und die Bedürfnisse der Klientinnen und Klienten ausgerichtetes Qualitätsmanagementsystem für den Pflegedienst eingeführt hat und aktiv bewirtschaftet."
+        ], "link": { "text": "Zertifikat concret AG (PDF)", "doc": "/wp-content/uploads/2024/01/Zertifikat-concret-AG_gueltig-ab-03.01.2024.pdf" } },
+        { "typ": "zitat", "text": "Den Verantwortlichen der Spitex Heitersberg ist es gelungen, im Prozess zur Zertifizierung die Mitarbeitenden aktiv einzubeziehen und mit auf den Weg zu nehmen. Damit wird die gute Qualität der Pflege tagtäglich bei den Klient:innen gelebt.", "autor": "Elsbeth Luginbühl", "rolle": "Geschäftsführerin concret AG" },
+        { "typ": "text", "html": [
+          "Gute Pflegequalität ist eine zentrale Voraussetzung für die Sicherheit der Klientinnen und Klienten, für schlanke Prozesse und für den Erhalt von gut qualifiziertem Pflegepersonal. Transparente Qualitätsvorgaben und der Nachweis ihrer Einhaltung schaffen Vertrauen – bei Klientinnen und Klienten, Angehörigen und der Öffentlichkeit.",
+          "Mit der wissenschaftlich fundierten und ressourcenschonenden Methode des Swiss Care Excellence Certificate wird die Kerndienstleistung Pflege gemessen, bewertet und ausgewiesen – und im Rahmen des kontinuierlichen Verbesserungsprozesses aktiv bewirtschaftet."
+        ] },
+        { "typ": "liste", "titel": "Feedbackmanagement", "intro": "Wir pflegen eine Lernkultur. Rückmeldungen – positive wie negative – sehen wir als Chance, uns laufend zu verbessern. Ziele unseres Feedbackmanagements sind:", "punkte": [
+          "Bedürfnisse und Anliegen aller Anspruchsgruppen ernst nehmen – Klientinnen und Klienten, Angehörige, Mitarbeitende, Gemeinden, Partner und Zuweisende",
+          "Sicherheit für die Klientinnen und Klienten erhöhen",
+          "Unsere Gesamtqualität laufend weiterentwickeln",
+          "Risikosituationen und mögliche Fehlerquellen rasch erkennen und beheben",
+          "Prozesse und Abläufe überprüfen und laufend optimieren",
+          "Datenschutz"
+        ] },
+        { "typ": "aufruf", "titel": "Ihre Meinung ist uns wichtig", "text": "Teilen Sie uns mit, wie zufrieden Sie mit unseren Dienstleistungen sind. Das Formular dauert nur wenige Minuten.", "url": "https://forms.office.com/e/WxAsZFmJ4x?origin=lprLink", "linktext": "Zum Kundenfeedback-Formular" }
+      ],
+      "seitenleiste": {
+        "kontakt": { "person": "monika-goldinger", "titel": "Kontakt Qualitätsmanagement" }
+      }
+    },
+
+    "strategie": {
+      "titel": "Strategie 2027",
+      "meta": "Die Strategie 2027 der Spitex Heitersberg: Vision und Werte, Positionierung, Dienstleistungen, Organisation, Personal, Qualität und Finanzierung.",
+      "gruppe": "organisation",
+      "eyebrow": "Über uns",
+      "h1": "Strategie 2027",
+      "lead": "2023 hat der Vorstand die bisherige Strategie 2020 überprüft und weiterentwickelt. Im August 2023 haben Vorstand und Geschäftsleitung die Strategie 2027 verabschiedet.",
+      "bild": "strategie",
+      "bild_alt": "Holzwürfel mit Symbolen, zu einer Treppe aufgestapelt",
+      "breit": true,
+      "bloecke": [
+        { "typ": "eckpunkte", "titel": "Sieben Eckpunkte", "punkte": [
+          { "titel": "Vision und Werte", "absaetze": [
+            "Wir sind eine moderne Arbeitgeberin, die ihre Arbeit in hoher Qualität auf die Kundenbedürfnisse ausrichtet.",
+            "Wir ermöglichen den Menschen in unserem Einzugsgebiet ein erfülltes, selbstbestimmtes Leben in den eigenen vier Wänden. Unsere Kundinnen und Kunden fühlen sich durch unsere Unterstützung zu Hause sicher und gut aufgehoben.",
+            "Ziel unserer Unterstützung ist die Hilfe zur Selbsthilfe. Wir begegnen Kunden und Mitarbeitenden mit Respekt, Achtung und Menschlichkeit. Die Wahrung von Würde, Autonomie und Individualität steht im Zentrum unseres Handelns."
+          ] },
+          { "titel": "Positionierung", "absaetze": [
+            "Wir erbringen unsere Dienstleistung in hoher Qualität und nachfragegerecht.",
+            "Wachstum ist aufgrund vermehrter Nachfrage und durch Zusammenschlüsse möglich.",
+            "Wir sind offen für Kooperationen und erbringen auch Dienstleistungen für Dritte."
+          ] },
+          { "titel": "Dienstleistungen", "absaetze": [
+            "Wir begleiten unsere Kundinnen und Kunden auf ihrem Lebensweg, «in guten wie in schlechten Zeiten» und «von der Wiege bis zur Bahre».",
+            "Wir sind eine agile, hochqualifizierte und bedarfsorientierte Organisation und richten uns schnell auf Neues aus.",
+            "Wir erbringen Dienstleistungen auch für andere Organisationen über das Einzugsgebiet hinaus."
+          ] },
+          { "titel": "Organisation", "absaetze": [
+            "Wir wählen dem Markt entsprechend die geeignete Organisationsform und prüfen dies periodisch."
+          ] },
+          { "titel": "Personal", "absaetze": [
+            "Wir setzen auf innovative Mitarbeitende, die sich für unsere Organisation einsetzen und sie aktiv mitgestalten. Wir ermöglichen eine sinnhafte Arbeit mit einem vielfältigen Aufgabengebiet und lassen, wo immer möglich, Selbstorganisation zu.",
+            "Wir investieren in eine gute Aus- und Weiterbildung und wollen eine attraktive Arbeitgebermarke sein: Unser Image gestalten wir nach innen und aussen gezielt, und der Name Spitex Heitersberg wird mit guten Eigenschaften verbunden."
+          ] },
+          { "titel": "Qualität", "absaetze": [
+            "Wir erbringen eine hohe Qualität direkt bei unseren Kundinnen und Kunden und investieren in Qualität, die bei ihnen ankommt.",
+            "Qualität wird zum «Selbstläufer», damit wir stetig lernen, uns weiterentwickeln und verbessern. Sie ist entscheidend, damit wir auch in Zukunft Dienstleistungen umfassend erbringen dürfen."
+          ] },
+          { "titel": "Finanzierung", "absaetze": [
+            "Unsere Aufgabe, Menschen ambulant zu versorgen, erfüllen wir mit Herzblut. Unsere unternehmerische Verantwortung lassen wir dabei nicht aus den Augen."
+          ] }
+        ] },
+        { "typ": "aufruf", "titel": "Die Strategie im Detail", "text": "Das vollständige Strategiepapier 2027 steht als PDF zum Herunterladen bereit.", "doc": "/wp-content/uploads/2023/11/SPH_Strategiepapier_2027_web.pdf", "linktext": "Strategie-Dokument (PDF, 0.2 MB)" }
+      ]
+    },
+
+    "verein-und-spenden": {
+      "titel": "Verein und Spenden",
+      "meta": "Werden Sie Mitglied im Verein Spitex Heitersberg oder unterstützen Sie uns mit einer Spende – per Überweisung, QR-Code oder Twint.",
+      "gruppe": "organisation",
+      "eyebrow": "Über uns",
+      "h1": "Verein Spitex Heitersberg",
+      "lead": "Mit einer Mitgliedschaft oder einer Spende helfen Sie mit, die Lebensqualität von Menschen in Ihrer Umgebung zu erhalten, die auf Unterstützung angewiesen sind.",
+      "bild": "verein",
+      "bild_alt": "Eine junge Hand hält behutsam die Hand eines älteren Menschen",
+      "bloecke": [
+        { "typ": "mitgliedschaft", "titel": "Werden Sie Mitglied", "preis": "Fr. 50.00", "einheit": "pro Jahr", "punkte": [
+          "Vergünstigung bei hauswirtschaftlichen Leistungen",
+          "Einladung zur jährlichen Mitgliederversammlung",
+          "Zustellung des Jahresberichts"
+        ], "link": "kontakt.html?betreff=mitgliedschaft#formular", "linktext": "Mitgliedschaft beantragen", "statuten": "/wp-content/uploads/2025/07/Statuten-genehmigt-27.05.25.pdf" },
+        { "typ": "liste", "titel": "Spenden Sie für die Spitex Heitersberg", "intro": "Nicht zweckgebundene Spenden verwenden wir für:", "punkte": [
+          "<strong>Klientinnen und Klienten</strong> – z. B. Linderung finanzieller Härtefälle, Leistungen, die Versicherungen nicht übernehmen, Nachbetreuung von Angehörigen verstorbener Klientinnen und Klienten",
+          "<strong>Mitarbeitende</strong> – z. B. Fort- und Weiterbildung, Personalanlässe, Teambildung und Gesundheitsförderung",
+          "<strong>Betrieb</strong> – z. B. Organisationsentwicklung, Anschaffung von Geräten, Hilfsmitteln und Material"
+        ], "nachtrag": "Zweckgebundene Zuwendungen wie Spenden und Legate verwenden wir im Sinne der Anordnungen der Spenderinnen und Spender." },
+        { "typ": "spenden" }
+      ],
+      "seitenleiste": {
+        "kontakt_allgemein": true
+      }
+    },
+
+    "medien": {
+      "titel": "Medien",
+      "meta": "Newsletter «Monitor», Fachartikel, Medienberichte und Jahresberichte der Spitex Heitersberg seit 2020.",
+      "gruppe": "organisation",
+      "eyebrow": "Über uns",
+      "h1": "Medien und Publikationen",
+      "lead": "Unser Newsletter «Monitor», Fachartikel und Geschichten aus dem Spitex-Alltag, Medienberichte und Jahresberichte – alle Ausgaben zum Nachlesen.",
+      "bloecke": [
+        { "typ": "medien" }
+      ],
+      "seitenleiste": {
+        "kontakt": { "person": "esther-vivarelli", "titel": "Medienstelle", "text": "Bei Fragen zu Publikationen, Text- und Bildinhalten sowie für journalistische Anfragen." }
+      }
+    },
+
+    "partner": {
+      "titel": "Partner",
+      "meta": "Spitäler, Kliniken, Institutionen, Bildungszentren und Verbände, mit denen die Spitex Heitersberg zusammenarbeitet.",
+      "gruppe": "organisation",
+      "eyebrow": "Über uns",
+      "h1": "Unsere verlässlichen Partner",
+      "lead": "Die ambulante Versorgung gelingt nur durch gute Vernetzung. Darum arbeiten wir mit Spitälern, Kliniken, Institutionen, Hausärztinnen und Hausärzten, Bildungszentren und weiteren Dienstleistern zusammen.",
+      "bild": "partner",
+      "bild_alt": "Zwei Hände fügen Puzzleteile zusammen",
+      "bloecke": [
+        { "typ": "links", "spalten": true, "gruppen": [
+          { "titel": "Spitäler und Kliniken", "links": [ { "text": "Kantonsspital Baden", "url": "http://www.kantonsspitalbaden.ch" }, { "text": "Kantonsspital Aarau", "url": "http://www.ksa.ch" }, { "text": "Spital Muri", "url": "http://www.spital-muri.ch" } ] },
+          { "titel": "Spezial- und Rehabilitationskliniken", "links": [ { "text": "Klinik Barmelweid", "url": "http://www.barmelweid.ch" }, { "text": "aarReha", "url": "http://www.aarreha.ch" }, { "text": "ZURZACH Care", "url": "http://www.zurzachcare.ch" }, { "text": "Rehaklinik Bellikon", "url": "http://www.rehabellikon.ch" } ] },
+          { "titel": "Psychiatrie", "links": [ { "text": "Psychiatrische Dienste Aargau (PDAG)", "url": "http://www.pdag.ch" }, { "text": "Klinik Schützen", "url": "http://www.klinikschuetzen.ch" } ] },
+          { "titel": "Palliative Care", "links": [ { "text": "Spitex Region Brugg", "url": "http://www.spitex-region-brugg.ch" }, { "text": "Hospiz Aargau", "url": "http://www.hospiz-aargau.ch" } ] },
+          { "titel": "Alters-, Pflegeheime und Institutionen", "links": [ { "text": "Büechberg", "url": "http://www.buechberg.ch" }, { "text": "Alterszentrum Im Grüt", "url": "http://www.az-imgruet.ch" }, { "text": "Reusspark", "url": "http://www.reusspark.ch" }, { "text": "Seniorenzentrum Tägerig", "url": "http://www.seniorenzentrum-taegerig.ch" }, { "text": "Betreutes Wohnen Aargau", "url": "http://www.betreuteswohnenaargau.ch" } ] },
+          { "titel": "Bildungseinrichtungen", "links": [ { "text": "Careum", "url": "http://www.careum.ch" }, { "text": "ZAG", "url": "https://www.zag.zh.ch" }, { "text": "OdA GS Aargau", "url": "http://www.oda-gsag.ch" }, { "text": "HFGS", "url": "http://www.hfgs.ch" } ] },
+          { "titel": "Weitere Dienstleister", "links": [ { "text": "Lifestage Solutions", "url": "http://www.lifestage-solutions.ch" }, { "text": "Publicare", "url": "https://www.publicare.ch" }, { "text": "Reuss Chemie", "url": "https://www.reusschemie.ch" }, { "text": "Biland Services", "url": "http://www.biland-services.ch" }, { "text": "Orcamedia", "url": "http://www.orcamedia.ch" } ] },
+          { "titel": "Verbände", "links": [ { "text": "BGM Aargau", "url": "https://www.bgm-ag.ch/" }, { "text": "VAKA", "url": "http://www.vaka.ch" }, { "text": "Spitex Schweiz", "url": "http://www.spitex.ch" }, { "text": "palliative aargau", "url": "http://www.palliative-aargau.ch" } ] }
+        ] }
+      ]
+    },
+
+    "kontakt": {
+      "titel": "Kontakt",
+      "meta": "Kontakt Spitex Heitersberg: Industriestrasse 12, 5507 Mellingen, Telefon 056 481 70 80, info@spitex-heitersberg.ch. Büro Montag bis Freitag.",
+      "eyebrow": "Kontakt",
+      "h1": "Wir sind gerne für Sie da",
+      "lead": "Rufen Sie uns an, schreiben Sie uns oder melden Sie sich direkt online an. Wir nehmen uns Zeit für Ihr Anliegen.",
+      "bloecke": [
+        { "typ": "kontaktseite" }
+      ]
+    },
+
+    "impressum": {
+      "titel": "Impressum",
+      "meta": "Impressum der Website der Spitex Heitersberg.",
+      "eyebrow": "Rechtliches",
+      "h1": "Impressum",
+      "klein": true,
+      "bloecke": [
+        { "typ": "angaben", "zeilen": [
+          { "titel": "Herausgeberin, Inhalte", "html": "Spitex Heitersberg<br>Industriestrasse 12<br>5507 Mellingen<br><a href=\"tel:+41564817080\">056 481 70 80</a><br><a href=\"mailto:info@spitex-heitersberg.ch\">info@spitex-heitersberg.ch</a>" },
+          { "titel": "Vertretungsberechtigte Person", "html": "Claudia Wippl, Geschäftsführerin" },
+          { "titel": "Handelsregister-Eintrag", "html": "Eingetragener Firmenname: Verein Spitex Heitersberg<br>UID: CHE-337.234.025" },
+          { "titel": "Fotos", "html": "Spitex Heitersberg" }
+        ] },
+        { "typ": "text", "titel": "Haftungsausschluss", "html": [
+          "Der Autor übernimmt keine Gewähr für die Richtigkeit, Genauigkeit, Aktualität, Zuverlässigkeit und Vollständigkeit der Informationen.",
+          "Haftungsansprüche gegen den Autor wegen Schäden materieller oder immaterieller Art, die aus dem Zugriff oder der Nutzung bzw. Nichtnutzung der veröffentlichten Informationen, durch Missbrauch der Verbindung oder durch technische Störungen entstanden sind, werden ausgeschlossen.",
+          "Alle Angebote sind freibleibend. Der Autor behält es sich ausdrücklich vor, Teile der Seiten oder das gesamte Angebot ohne gesonderte Ankündigung zu verändern, zu ergänzen, zu löschen oder die Veröffentlichung zeitweise oder endgültig einzustellen."
+        ] },
+        { "typ": "text", "titel": "Haftungsausschluss für Inhalte und Links", "html": [
+          "Verweise und Links auf Webseiten Dritter liegen ausserhalb unseres Verantwortungsbereichs. Es wird jegliche Verantwortung für solche Webseiten abgelehnt. Der Zugriff und die Nutzung solcher Webseiten erfolgen auf eigene Gefahr des jeweiligen Nutzers."
+        ] },
+        { "typ": "text", "titel": "Urheberrechtserklärung", "html": [
+          "Die Urheber- und alle anderen Rechte an Inhalten, Bildern, Fotos oder anderen Dateien auf dieser Website gehören ausschliesslich der Spitex Heitersberg oder den speziell genannten Rechteinhabern. Für die Reproduktion jeglicher Elemente ist die schriftliche Zustimmung des Urheberrechtsträgers im Voraus einzuholen."
+        ] }
+      ]
+    },
+
+    "datenschutz": {
+      "titel": "Datenschutz",
+      "meta": "Datenschutzerklärung der Website www.spitex-heitersberg.ch.",
+      "eyebrow": "Rechtliches",
+      "h1": "Datenschutzerklärung",
+      "lead": "von www.spitex-heitersberg.ch",
+      "klein": true,
+      "bloecke": [
+        { "typ": "html", "datei": "content/rechtliches/datenschutz.html" }
+      ]
+    }
+  }
+}
